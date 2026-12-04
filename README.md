@@ -84,6 +84,7 @@ Solutions to LeetCode problems in C++.
 | [0350-intersection-of-two-arrays-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0912-sort-an-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0912-sort-an-array) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+| [1859-sorting-the-sentence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1859-sorting-the-sentence) |
 ## Simulation
 |  |
 | ------- |
@@ -111,6 +112,7 @@ Solutions to LeetCode problems in C++.
 | [1143-longest-common-subsequence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1859-sorting-the-sentence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1859-sorting-the-sentence) |
 ## Counting
 |  |
 | ------- |
@@ -318,4 +320,8 @@ Solutions to LeetCode problems in C++.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0020-valid-parentheses) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
