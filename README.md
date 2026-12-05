@@ -101,6 +101,7 @@ Solutions to LeetCode problems in C++.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0020-valid-parentheses](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0125-valid-palindrome) |
@@ -186,6 +187,7 @@ Solutions to LeetCode problems in C++.
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0050-powx-n](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0231-power-of-two) |
@@ -195,6 +197,7 @@ Solutions to LeetCode problems in C++.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0070-climbing-stairs](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1143-longest-common-subsequence) |
