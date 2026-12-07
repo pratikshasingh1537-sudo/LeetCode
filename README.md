@@ -13,6 +13,7 @@ Solutions to LeetCode problems in C++.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0035-search-insert-position) |
+| [0051-n-queens](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0090-subsets-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0090-subsets-ii) |
@@ -249,6 +250,7 @@ Solutions to LeetCode problems in C++.
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0090-subsets-ii) |
@@ -330,4 +332,8 @@ Solutions to LeetCode problems in C++.
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1859-sorting-the-sentence) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
