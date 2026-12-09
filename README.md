@@ -106,6 +106,7 @@ Solutions to LeetCode problems in C++.
 | [0005-longest-palindromic-substring](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0020-valid-parentheses](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0020-valid-parentheses) |
+| [0072-edit-distance](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0242-valid-anagram) |
@@ -203,6 +204,7 @@ Solutions to LeetCode problems in C++.
 | [0005-longest-palindromic-substring](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0010-regular-expression-matching) |
 | [0070-climbing-stairs](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0072-edit-distance) |
 | [0509-fibonacci-number](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0509-fibonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1143-longest-common-subsequence) |
 ## Memoization
