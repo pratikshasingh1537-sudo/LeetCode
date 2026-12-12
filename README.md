@@ -16,6 +16,7 @@ Solutions to LeetCode problems in C++.
 | [0051-n-queens](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0090-subsets-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0162-find-peak-element) |
@@ -80,6 +81,7 @@ Solutions to LeetCode problems in C++.
 | ------- |
 | [0015-3sum](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0242-valid-anagram) |
@@ -134,6 +136,7 @@ Solutions to LeetCode problems in C++.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0283-move-zeroes) |
