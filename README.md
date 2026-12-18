@@ -14,6 +14,7 @@ Solutions to LeetCode problems in C++.
 | [0027-remove-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0035-search-insert-position) |
 | [0051-n-queens](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0051-n-queens) |
+| [0075-sort-colors](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -83,6 +84,7 @@ Solutions to LeetCode problems in C++.
 | ------- |
 | [0015-3sum](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0217-contains-duplicate) |
@@ -138,6 +140,7 @@ Solutions to LeetCode problems in C++.
 | [0016-3sum-closest](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0125-valid-palindrome) |
@@ -339,9 +342,14 @@ Solutions to LeetCode problems in C++.
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0075-sort-colors) |
 | [1859-sorting-the-sentence](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/1859-sorting-the-sentence) |
 ## Algorithm X
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0051-n-queens) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
