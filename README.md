@@ -24,6 +24,7 @@ Solutions to LeetCode problems in C++.
 | [0162-find-peak-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0283-move-zeroes) |
@@ -66,6 +67,7 @@ Solutions to LeetCode problems in C++.
 | [0012-integer-to-roman](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0326-power-of-three) |
@@ -153,6 +155,7 @@ Solutions to LeetCode problems in C++.
 | [0125-valid-palindrome](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/pratikshasingh1537-sudo/LeetCode/tree/master/0349-intersection-of-two-arrays) |
